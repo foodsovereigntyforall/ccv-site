@@ -2,10 +2,8 @@ title: Cultivating Community
 tagline: Food Sovereignty for All
 description: Cultivating Community. Food sovereignty for all.
 
-# GitHub Pages project URL. For the custom domain, set url to
-# https://foodsovereigntyforall.com and baseurl to "".
-url: https://foodsovereigntyforall.github.io
-baseurl: /ccv-site
+url: https://foodsovereigntyforall.com
+baseurl: ""
 
 defaults:
   - scope:
@@ -15,7 +13,6 @@ defaults:
 
 exclude:
   - README.md
-  - TODO.md
   - app.py
   - Gemfile
   - Gemfile.lock
