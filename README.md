@@ -4,7 +4,7 @@ This is the website for **Cultivating Community: Food Sovereignty for All**.
 Everything needed to build the site lives in this repository (a "repo", which is
 a project folder that keeps a history of every change).
 
-Current address: https://cousingus.github.io/ccv-site/
+Current address: https://foodsovereigntyforall.github.io/ccv-site/
 
 ## How it works
 

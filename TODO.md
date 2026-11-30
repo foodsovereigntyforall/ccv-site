@@ -1,17 +1,7 @@
 # To do (temporary file)
 
-Delete this file once both tasks are done, and remove it from `exclude` in
+Delete this file once the task below is done, and remove it from `exclude` in
 `_config.yml`.
-
-## Move to the organization's GitHub account
-
-1. Transfer the repo to the organization.
-2. In the new repo, go to **Settings → Pages** and set the source to
-   **GitHub Actions**.
-3. Update `url` and `baseurl` in `_config.yml`, and the addresses in
-   `README.md`.
-4. Run the deploy workflow and check the new address. Links to the old GitHub
-   Pages address should be assumed to stop working.
 
 ## Move to the custom domain
 
