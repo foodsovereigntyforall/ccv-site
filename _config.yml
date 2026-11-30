@@ -15,6 +15,8 @@ defaults:
 
 exclude:
   - README.md
+  - TODO.md
+  - app.py
   - Gemfile
   - Gemfile.lock
   - docs/

@@ -5,11 +5,11 @@ permalink: /programs/
 
 # Programs
 
-### Farm
-We have an urban farm
+### Distribution
+Every [Sunday]({{ site.baseurl }}/events) we give away farmed and rescued food  
 
 ### Rescue
-We rescue food from farms, bakeries and retail establishments.
+We rescue food from farms, bakeries and retail establishments.  
 
-### Distribution
-Every [Sunday]({{ site.baseurl }}/events) we give away farmed and rescued food
+### Farm
+We're working on a DC urban farm for 2027
