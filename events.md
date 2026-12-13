@@ -3,11 +3,14 @@ title: Events
 permalink: /events/
 ---
 
-# Free Groceries
+# Food Rescue Distribution
 ## Sundays • 12pm - 2pm 
-### 3417 14th St. NW  @ [Dandelion Collective DC](https://www.dandelioncollectivedc.com/) 
+### 3417 14th St. NW  @ [Dandelion Collective DC](https://www.dandelioncollectivedc.com/)   
 ([Google Maps](https://www.google.com/maps/search/?api=1&query=3417+14th+St+NW+Washington+DC+20010) · [Apple Maps](https://maps.apple.com/?q=3417+14th+St+NW+Washington+DC+20010))
 
-### Prepared meals, organic produce, sandwiches, bagels, bread & more !
+Prepared meals, organic produce, sandwiches, bagels, bread & more !
   
-# All are welcome, All food is free
+## All are welcome
+## All food is free
+
+{% include carousel.html photos=site.data.event_photos label="Photos from our events" %}

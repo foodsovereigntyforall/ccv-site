@@ -1,0 +1,16 @@
+- name: Dandelion Collective
+  url: https://www.dandelioncollectivedc.com
+  logo: /assets/images/partners/dandelion-collective.png
+  blurb: Providing a home for food distribution every Sunday
+- name: DC Food Rescue
+  url: https://www.unitedforfood.org/programs
+  logo: /assets/images/partners/dc-food-rescue.png
+  blurb: Helping us find and rescue food from around DC
+- name: DC Central Kitchen
+  url: https://dccentralkitchen.org
+  logo: /assets/images/partners/dc-central-kitchen.png
+  blurb: Providing packaged complete prepared meals
+- name: Chesapeake Bay Foundation's Clagett Farm
+  url: https://clagettcsasales.org
+  logo: /assets/images/partners/clagett-farm.png
+  blurb: Providing fresh seasonal veggies

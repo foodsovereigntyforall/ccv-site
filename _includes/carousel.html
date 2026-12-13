@@ -1,0 +1,32 @@
+{%- assign photos = include.photos %}
+<section class="carousel" aria-roledescription="carousel" aria-label="{{ include.label | default: 'Photos' }}">
+  <div class="carousel__track" tabindex="0">
+    {%- for photo in photos %}
+    <figure class="carousel__slide" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}">
+      {%- if photo.link %}<a href="{{ photo.link }}" target="_blank" rel="noopener">{% endif -%}
+      <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+      {%- if photo.link %}</a>{% endif %}
+    </figure>
+    {%- endfor %}
+  </div>
+  <button class="carousel__btn carousel__btn--prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <button class="carousel__btn carousel__btn--next" type="button" aria-label="Next photo">&#8250;</button>
+</section>
+<script>
+  document.querySelectorAll('.carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.carousel__track');
+    function step(dir) {
+      var atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      var atStart = track.scrollLeft <= 2;
+      if (dir > 0 && atEnd) track.scrollTo({ left: 0, behavior: 'smooth' });
+      else if (dir < 0 && atStart) track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+      else track.scrollBy({ left: dir * track.clientWidth, behavior: 'smooth' });
+    }
+    carousel.querySelector('.carousel__btn--prev').addEventListener('click', function () { step(-1); });
+    carousel.querySelector('.carousel__btn--next').addEventListener('click', function () { step(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    });
+  });
+</script>

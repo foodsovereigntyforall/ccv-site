@@ -1,0 +1,11 @@
+# Photos shown in the carousel at the bottom of the Events page.
+# To add a photo: put the image in assets/images/events/ and add an entry below.
+# "link" is optional (e.g. the Instagram post the photo came from).
+
+- src: /assets/images/events/sunday-distribution-bread-table.jpg
+  alt: Two volunteers cheering behind a table of fresh bread at a Sunday free grocery distribution
+  link: https://www.instagram.com/p/DRxUrhvEVE1/
+
+- src: /assets/images/events/sunday-prepared-meals.jpg
+  alt: Trays of prepared meals ready to hand out on a Sunday at 3417 14th St NW
+  link: https://www.instagram.com/p/DgDSaX7RuYN/

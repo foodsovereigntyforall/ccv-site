@@ -31,7 +31,8 @@ links and bold text.
 
 | To change | Edit this file |
 | --- | --- |
-| About page | `about.md` |
+| About › Partners page | `partners.md` (logos in `_data/partners.yml`) |
+| About › Team page | `team.md` |
 | Programs page | `programs.md` |
 | Events page | `events.md` |
 | Volunteer page | `volunteer.md` |

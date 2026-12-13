@@ -15,6 +15,8 @@
 </head>
 <body class="layout-{{ page.layout }}">
   {% include nav.html %}
+  {%- assign url_head = page.url | slice: 0, 7 %}
+  {%- if url_head == "/about/" %}{% include about-nav.html %}{% endif %}
   <main>
     {{ content }}
   </main>
